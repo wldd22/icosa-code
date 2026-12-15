@@ -6,11 +6,11 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/ky8ogcc3wwv0peb7e1bir7f5)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A pocket-sized Morse Code decoder with a button and LEDs.
+> A pocket-sized Morse Code decoder with a button and LEDs, using a XIAO RP2040 programmed in CircuitPython.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 1 | 13.59h | 4 |
+| Week 5 | Tier 1 | 12.07h | 4 |
 
 ## Contents
 
@@ -47,7 +47,7 @@ The goal is to have a very compact board, with the LEDs and one button on one si
 
 ### 2026-11-07: Big progress today. First, I designed the schematic based on the plans I made previously. Here's what it looks like:
 
-**4.52h**
+**4h** _(4.52h logged, adjusted by a reviewer)_
 
 Big progress today. First, I designed the schematic based on the plans I made previously. Here's what it looks like:
 
@@ -73,7 +73,7 @@ Next I'll add more graphics to the back of the board, since it's a little bare r
 
 ### 2026-11-08: I made some more changes to the layout and positioning of some components and graphics, and then added more silkscreen graphics too, notably, the big morse code message around the icosahedron wirefram
 
-**4h**
+**3h** _(4h logged, adjusted by a reviewer)_
 
 I made some more changes to the layout and positioning of some components and graphics, and then added more silkscreen graphics too, notably, the big morse code message around the icosahedron wireframe on the back of the board. I'll leave it to you to figure out what that says. I'll just say, it took *a while* to arrange that properly and evenly and import it correctly on the board.
 
